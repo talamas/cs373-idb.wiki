@@ -28,4 +28,7 @@ Each Car and Manufacturer has a Modal Page like the one in Figure 4 that shows t
 
 #Backend
 ##Flask
+Our Carina instance runs a Flask python application, which routes URL requests to the specified resource, and directs them to the index page if they specify an invalid address. When we have created our database Flask will use SQLAlchemy to retrieve the page specific content for each car and manufacturer page on demand, and render the webpage based on the resource template. 
+
 ##SQLAlchemy
+SQLAlchemy will be used to manage the database on top of a mySQL server. Currently SQLAlchemy is only used to lay out the resource models in models.py, and their creation from data. In the future it will query the database and build the models (cars and manufacturers) when required by the flask application.
