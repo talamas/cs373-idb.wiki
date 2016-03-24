@@ -9,6 +9,8 @@ We used a template called Agency by Blackrock Design which we found in the websi
 We also chose this template for the clearness of the pictures and easiness to see more details about the projects and pictures of the website.
 
 #Bootstrap and CSS
+Bootstrap is a sleek, intuitive, and powerful mobile first front-end framework for faster and easier web development. With Bootstrap, you can build for a single platform and it'll magically adapt to any other, whether it's a tablet, a mobile device, or a web application.
+
 We used several Bootstrap frameworks in our Navigation Bar. We made several changes in our css files such as making the border transparent, using several colors and several fonts. Some of the fonts like Roboto Slab and Monserrat were obtained from Google Api https://fonts.googleapis.com/css?family=Roboto+Slab:400,100,300,700, https://fonts.googleapis.com/css?family=Kaushan+Script, https://fonts.googleapis.com/css?family=Droid+Serif:400,700,400italic,700italic
 
 ![Figure 1. Navigation Bar](https://github.com/talamas/cs373-idb/blob/dev/app/static/img/wiki/Screen%20Shot%202016-03-24%20at%204.49.39%20PM.png)
