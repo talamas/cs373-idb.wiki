@@ -5,6 +5,7 @@ Members:<br>
 * Samuel You
 * Chris Getz
 * Lincoln Turner
+
 ##Introduction
 For many of us it has always been a dream to buy the latest sports car in the market, unfortunately for us we are college students who have to pay ever increasing tuition, but we are CS students which means we will eventually make enough money to buy what ever car we want (although we might no have time to drive it).
 Our team decided to make this project about the latest sports cars in order to learn more about them and to teach others about them, and besides who doesn't love looking at sports cars?
