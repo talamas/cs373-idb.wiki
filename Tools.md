@@ -1,8 +1,14 @@
 # AngularJS
 
-# BOOTSTRAP
-We used Twitter Bootstrap 3 to improve our HTML and CSS in order to make our web page aesthetically pleasing. We initially got the template for our website in http://startbootstrap.com/template-categories/all/ and we chose Agency which was made by Blackrock Digital http://startbootstrap.com/template-overviews/agency/ because we felt that it fitted with our theme.
+# Front End
+#Design Goals & Inspiration
+Whether you are a person that is obsessed with cars or you just use them to get from point A to point B, you can't deny that there are some beautiful pieces of machinery that make us turn our necks every time they drive past us. Our goal was to learn more about the most majestic automobiles on the market and to teach other about them. Our current page focuses only on three manufacturers, Ferrari, Lamborghini and McLaren, which make really fantastic cars and we have added a few to show it.The challenge for us will be to decide which cars are better than others since in most cases it narrows down to personal preference.
 
+#Our Design
+We used a template called Agency by Blackrock Design which we found in the website called StartBootstrap (http://startbootstrap.com/template-categories/all/). We chose this template because we felt that it fits in with our topic, a black, white and yellow color represents gracefulness, perfection and respect which we must all have when driving a car that can go more than 300 miles/hour.
+We also chose this template for the clearness of the pictures and easiness to see more details about the projects and pictures of the website.
+
+#Bootstrap and CSS
 We used several Bootstrap frameworks in our Navigation Bar. We made several changes in our css files such as making the border transparent, using several colors and several fonts. Some of the fonts like Roboto Slab and Monserrat were obtained from Google Api https://fonts.googleapis.com/css?family=Roboto+Slab:400,100,300,700, https://fonts.googleapis.com/css?family=Kaushan+Script, https://fonts.googleapis.com/css?family=Droid+Serif:400,700,400italic,700italic
 
 ![Figure 1. Navigation Bar](https://github.com/talamas/cs373-idb/blob/dev/app/static/img/wiki/Screen%20Shot%202016-03-24%20at%204.49.39%20PM.png)
