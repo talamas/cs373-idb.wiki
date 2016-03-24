@@ -32,3 +32,6 @@ Our Carina instance runs a Flask python application, which routes URL requests t
 
 ##SQLAlchemy
 SQLAlchemy will be used to manage the database on top of a mySQL server. Currently SQLAlchemy is only used to lay out the resource models in models.py, and their creation from data. In the future it will query the database and build the models (cars and manufacturers) when required by the flask application.
+
+#Embedding Media Services 
+##Manufacturer Logos 
