@@ -1,6 +1,5 @@
 # AngularJS
 
-# HTML
 # BOOTSTRAP
 We used Twitter Bootstrap 3 to improve our HTML and CSS in order to make our web page aesthetically pleasing. We initially got the template for our website in http://startbootstrap.com/template-categories/all/ and we chose Agency which was made by Blackrock Digital http://startbootstrap.com/template-overviews/agency/ because we felt that it fitted with our theme.
 
