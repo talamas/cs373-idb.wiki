@@ -35,3 +35,23 @@ SQLAlchemy will be used to manage the database on top of a mySQL server. Current
 
 #Embedding Media Services 
 ##Manufacturer Logos 
+Ferrari
+https://www.carbuyertom.com/blog/wp-content/uploads/2015/05/ferrari-logo.jpg
+lamborghini
+https://upload.wikimedia.org/wikipedia/en/thumb/d/df/Lamborghini_Logo.svg/896px-Lamborghini_Logo.svg.png
+mclaren
+http://vignette3.wikia.nocookie.net/theformula1/images/1/10/Mclaren_logo_2.jpg/revision/latest?cb=20140613152349
+
+##Cars
+Aventador
+http://www.motortrend.com/uploads/sites/5/2012/01/Lamborghini-Aventador-front-view.jpg
+http://www.carbodydesign.com/media/2011/03/Lamborghini-Aventador-LP-700-4-side-view.jpg
+huracan
+http://iluxcars.com/wp-content/uploads/2015/12/9.jpg
+http://www.botbnews.com/wp-content/uploads/2013/12/Lambo-Huracan-9.jpg
+Centenario
+http://cdn.lamborghini.com/content/models/Centenario_LP_770-4/Lamborghini-Centenario-geneva-motorshow-2016-Slide-1.jpg
+http://pictures.topspeed.com/IMG/crop/201603/2016-lamborghini-centenar-3_600x0w.jpg
+Berlinetta
+http://st.automobilemag.com/uploads/sites/11/2012/03/2013-Ferrari-F12-Berlinetta-side-view.jpg
+http://auto.ferrari.com/en_EN/wp-content/uploads/sites/5/2013/07/Ferrari-F12berlinetta.jpg
