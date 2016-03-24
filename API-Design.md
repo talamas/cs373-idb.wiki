@@ -8,7 +8,7 @@ As shown in the image above, you can specify the routing for your API. For examp
 <br>Another nice thing about Apiary is that as you go writing the blueprint, Apiary will automatically create a documentation for it. To see our documentation click [here](docs.carsapi1.apiary.io). From there anyone can make a call to the mock server which is another nice feature in Apiary. 
 
 ## Overview of our API
-We have three main API calls. The first one is a Get call that will return meta data in JSON with the URLs to the other two API calls.<br>For example, a request like `Get http://sweetrides.me/api` will return something this:<br>
+We have three main API calls. The first one is a Get call that will return meta data in JSON with the URLs to the other two API calls.<br>For example, a request like <br>`Get http://sweetrides.me/api` <br>will return something this:<br>
 `        {
             'urls': {
                         "cars": "/cars",
@@ -16,8 +16,8 @@ We have three main API calls. The first one is a Get call that will return meta 
                     }
         }`
 
-The second API call is a Get call that will return a JSON object with a list of all the cars and the third API call is also a Get call that will return a JSON object with a list of all the manufacturers. <br>
-For example, a request like `Get http://sweetrides.me/api/cars` would return something like this:<br>
+<br><br>The second API call is a Get call that will return a JSON object with a list of all the cars and the third API call is also a Get call that will return a JSON object with a list of all the manufacturers. <br>
+For example, a request like<br> `Get http://sweetrides.me/api/cars` <br>would return something like this:<br>
 `        {
             "1":{
                 "make": "Lamborhini,
