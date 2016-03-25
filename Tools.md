@@ -60,46 +60,9 @@ Every database must start with a well thought out representation of the data you
 
 
 #Embedding Media Services 
+
 ##Manufacturer Logos 
-Ferrari
-![](https://github.com/talamas/cs373-idb/blob/dev/app/static/img/manufacturers/ferrari.jpg)
-https://www.carbuyertom.com/blog/wp-content/uploads/2015/05/ferrari-logo.jpg
-
-Lamborghini
-![](https://github.com/talamas/cs373-idb/blob/dev/app/static/img/manufacturers/lamborghini.png)
-https://upload.wikimedia.org/wikipedia/en/thumb/d/df/Lamborghini_Logo.svg/896px-Lamborghini_Logo.svg.png
-
-McLaren
-![](https://github.com/talamas/cs373-idb/blob/dev/app/static/img/manufacturers/mclaren.jpg)
-http://vignette3.wikia.nocookie.net/theformula1/images/1/10/Mclaren_logo_2.jpg/revision/latest?cb=20140613152349
+The manufacturer logos are from [carlogos.org](http://www.carlogos.org/) and are at well formatted addresses. We can pull the image from the website for any manufactured by simply requesting it from /Car-Logos/<Manufacturer>-logo-1.jpg
 
 ##Cars
-Aventador
-![](https://github.com/talamas/cs373-idb/blob/dev/app/static/img/cars/aventador.jpg)
-http://www.motortrend.com/uploads/sites/5/2012/01/Lamborghini-Aventador-front-view.jpg
-![](https://github.com/talamas/cs373-idb/blob/dev/app/static/img/cars/aventador_preview.jpg)
-http://www.carbodydesign.com/media/2011/03/Lamborghini-Aventador-LP-700-4-side-view.jpg
-
-Huracan
-![](https://github.com/talamas/cs373-idb/blob/dev/app/static/img/cars/huracan.jpg)
-http://iluxcars.com/wp-content/uploads/2015/12/9.jpg
-![](https://github.com/talamas/cs373-idb/blob/dev/app/static/img/cars/huracan_preview.jpg)
-http://www.botbnews.com/wp-content/uploads/2013/12/Lambo-Huracan-9.jpg
-
-Centenario
-![](https://github.com/talamas/cs373-idb/blob/dev/app/static/img/cars/centenario.jpg)
-http://cdn.lamborghini.com/content/models/Centenario_LP_770-4/Lamborghini-Centenario-geneva-motorshow-2016-Slide-1.jpg
-![](https://github.com/talamas/cs373-idb/blob/dev/app/static/img/cars/centenario_preview.jpg)
-http://pictures.topspeed.com/IMG/crop/201603/2016-lamborghini-centenar-3_600x0w.jpg
-
-Berlinetta
-![](https://github.com/talamas/cs373-idb/blob/dev/app/static/img/cars/berlinetta.jpg)
-http://st.automobilemag.com/uploads/sites/11/2012/03/2013-Ferrari-F12-Berlinetta-side-view.jpg
-![](https://github.com/talamas/cs373-idb/blob/dev/app/static/img/cars/berlinetta_preview.jpg)
-http://auto.ferrari.com/en_EN/wp-content/uploads/sites/5/2013/07/Ferrari-F12berlinetta.jpg
-
-McLaren p1
-![](https://github.com/talamas/cs373-idb/blob/dev/app/static/img/cars/mclarenp1.jpg)
-http://test-drivez.com/data_images/gallery/mclaren-p1/mclaren-p1-06.jpg
-![](https://github.com/talamas/cs373-idb/blob/dev/app/static/img/cars/mclarenp1_preview.jpg)
-http://www.egmcartech.com/wp-content/uploads/2012/09/mclarenp1new-10.jpg
+The car images are from the [Edmunds API](http://developer.edmunds.com/) Media endpoint.
