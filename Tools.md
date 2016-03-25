@@ -62,7 +62,7 @@ Every database must start with a well thought out representation of the data you
 #Embedding Media Services 
 
 ##Manufacturer Logos 
-The manufacturer logos are from [carlogos.org](http://www.carlogos.org/) and are at well formatted addresses. We can pull the image from the website for any manufactured by simply requesting it from /Car-Logos/<Manufacturer>-logo-1.jpg
+The manufacturer logos are from [carlogos.org](http://www.carlogos.org/) and are at well formatted addresses. We can pull the image from the website for any manufactured by simply requesting it from /Car-Logos/\<Manufacturer\>-logo-1.jpg
 
 ##Cars
 The car images are from the [Edmunds API](http://developer.edmunds.com/) Media endpoint.
