@@ -26,5 +26,5 @@ Atributes:
 
 There exists a one to many relationship between a manufacturer and a model, meaning that a model has only one manufacturer but a manufacturer can have one or more models. This relationship is modeled with the next figure:
 
-![](https://github.com/talamas/cs373-idb/blob/database/UML.pdf)
+![](https://github.com/talamas/cs373-idb/blob/database/UML.png)
 
