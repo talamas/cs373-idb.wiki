@@ -35,6 +35,7 @@ There exists a one to many relationship between a manufacturer and a model, mean
 This details the specific data types and properties of the models.
 
   \*  indicates the Models Primary Key
+
  ** indicates a Foreign Key
 
 ###Cars
