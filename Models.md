@@ -10,17 +10,19 @@ Atributes:
 * model: a brand of vehicle produced and sold by a manufacturer
 * price: the amount of money you need to pay to buy this car
 * horsepower: unit to measure the power of the engine (1 hp = 745.7 watts)
+* img_url: Url of the top bing image search of the car
 
 ### Manufactuer
 
 Represents an automobile manufacturer
 
 Atributes:
-* id: a unique identifier for a particular manufactuer
-* num_models: number of models this manufactuer produces
+* id: a unique identifier for a particular manufacturer
+* num_models: number of models this manufacturer produces
 * name: name of the manufacturer
 * avg_horsepower: average horsepower of all the manufacturer's models
 * avg_price: average price of all the manufacturer's models
+* img_url: Url of the manufacturer logo
 
 ## Relation between models
 
