@@ -41,11 +41,13 @@ The database that we build on top of is an instance of a MySQL server hosted on 
 ##Edmunds API
 The [Edmunds API](http://developer.edmunds.com/) vehicles endpoint is the main source of the information stored in our database. We get the list of all manufacturers and their respective models. For each model we select the newest year and basic style, as the Edmunds API subdivides models based on these attributes. In the future we might get all of the years and/or styles from the database. 
 
+##Bing API
+The 
 
 ##Embedding Media Services 
 
 ###Manufacturer Logos 
-The manufacturer logos are from [carlogos.org](http://www.carlogos.org/) and are at well formatted addresses. We can pull the image from the website for any manufactured by simply requesting it from /Car-Logos/\<Manufacturer\>-logo-1.jpg
+The manufacturer logos are from [carlogos.org](http://www.carlogos.org/) and are at well formatted addresses. We can pull the image from the website for any manufactured by simply requesting it from /Car-Logos/\<Manufacturer\>-logo-1.jpg . We found that some of the manufacturers logos were not present, so if they are not found then we fall back on using the [Bing API] (https://datamarket.azure.com/dataset/bing/search).
 
 ###Cars
-The car images are from the [Bing API](https://datamarket.azure.com/dataset/bing/search) Images endpoint. They are the top rated image for the bing search composed of the manufacturer name and the model name.
+The car images are from the [Bing API] (https://datamarket.azure.com/dataset/bing/search) Images endpoint. They are the top rated image for the bing search composed of the manufacturer name and the model name.
