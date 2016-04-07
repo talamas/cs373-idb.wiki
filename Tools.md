@@ -33,32 +33,6 @@ Our Carina instance runs a Flask python application, which routes URL requests t
 ##SQLAlchemy
 SQLAlchemy will be used to manage the database on top of a mySQL server. Currently SQLAlchemy is only used to lay out the resource models in models.py, and their creation from data. In the future it will query the database and build the models (cars and manufacturers) when required by the flask application.
 
-##Models
-Every database must start with a well thought out representation of the data you are storing. We decided based on the information available from the [Edmunds API](http://developer.edmunds.com/) what information we wanted to provide, and we associate the data with either cars or car manufacturers.
-*  indicates the Primary Key
-** indicates a Foreign Key
-
-###Cars
-| Attribute name | Type       |
-| ------------- |-------------| 
-| id* | Integer |
-| make_id** | Integer   | 
-| model | String |
-|year| Integer |
-|price| Integer|
-|safety_rating| Integer |
-
-###Manufacturers
-| Attribute name | Type       |
-| ------------- |-------------| 
-| id* | Integer |
-| name | String   | 
-| country | String |
-|avg_saftey_rating| Integer |
-|avg_price| Integer|
-|num_models| Integer |
-
-
 #Embedding Media Services 
 
 ##Manufacturer Logos 
