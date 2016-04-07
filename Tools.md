@@ -31,7 +31,10 @@ Each Car and Manufacturer has a Modal Page like the one in Figure 4 that shows t
 Our Carina instance runs a Flask python application, which routes URL requests to the specified resource, and directs them to the index page if they specify an invalid address. When we have created our database Flask will use SQLAlchemy to retrieve the page specific content for each car and manufacturer page on demand, and render the webpage based on the resource template. 
 
 ##SQLAlchemy
-SQLAlchemy will be used to manage the database on top of a mySQL server. Currently SQLAlchemy is only used to lay out the resource models in models.py, and their creation from data. In the future it will query the database and build the models (cars and manufacturers) when required by the flask application.
+SQLAlchemy is used to manage the database on top of a MySQL server. SQLAlchemy is what lays out the resource models in models.py, and is responsible for their creation and addition into the MySQL server. SQLAlchemy also services the Cars API by handling queries and returning the resulting json objects to Flask. 
+
+##MySQL
+The database that we build on top of is an instance of a MySQL server hosted on our Carina server. We setup the database by adding all of the models from cars_list.json and makes_list.json. These files are created/updated by running scrape.py, which uses the [Edmunds API](http://developer.edmunds.com/) vehicles endpoint and the [Bing API](https://datamarket.azure.com/dataset/bing/search) Images endpoint. 
 
 #Embedding Media Services 
 
@@ -39,4 +42,4 @@ SQLAlchemy will be used to manage the database on top of a mySQL server. Current
 The manufacturer logos are from [carlogos.org](http://www.carlogos.org/) and are at well formatted addresses. We can pull the image from the website for any manufactured by simply requesting it from /Car-Logos/\<Manufacturer\>-logo-1.jpg
 
 ##Cars
-The car images are from the [Edmunds API](http://developer.edmunds.com/) Media endpoint.
+The car images are from the [Bing API](https://datamarket.azure.com/dataset/bing/search) Images endpoint.
