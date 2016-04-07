@@ -30,3 +30,30 @@ There exists a one to many relationship between a manufacturer and a model, mean
 
 ![](https://github.com/talamas/cs373-idb/blob/database/UML.png)
 
+## Physical Model
+
+This details the specific data types and properties of the models.
+
+*  indicates the Models Primary Key
+** indicates a Foreign Key
+
+###Cars
+| Attribute name | Type       |
+| ------------- |-------------| 
+| id* | Integer |
+| make_id** | Integer   | 
+| model | Unique String(80) |
+|year| Integer |
+|price| Integer|
+|horsepower| Integer |
+
+###Manufacturers
+| Attribute name | Type       |
+| ------------- |-------------| 
+| id* | Integer |
+| name | Unique String (80) | 
+|avg_horsepower| Double |
+|avg_price| Double|
+|num_models| Integer |
+
+
