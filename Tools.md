@@ -39,7 +39,9 @@ The database that we build on top of is an instance of a MySQL server hosted on 
 #Data Collection
 
 ##Edmunds API
-The [Edmunds API](http://developer.edmunds.com/) vehicles endpoint is the main source of the information stored in our database. We get the list of all manufacturers and their respective models. For each model we select the newest year and basic style, as the Edmunds API subdivides models based on these attributes. 
+The [Edmunds API](http://developer.edmunds.com/) vehicles endpoint is the main source of the information stored in our database. We get the list of all manufacturers and their respective models. For each model we select the newest year and basic style, as the Edmunds API subdivides models based on these attributes. In the future we might get all of the years and/or styles from the database. 
+
+
 ##Embedding Media Services 
 
 ###Manufacturer Logos 
