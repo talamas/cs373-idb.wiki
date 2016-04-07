@@ -1,0 +1,30 @@
+## Conceptual Model
+
+### Car
+
+Represents an automobile model. 
+
+Atributes:
+* id: a unique identifier for a particular car
+* make: manufacturer who produces and sells this particular model
+* model: a brand of vehicle produced and sold by a manufacturer
+* price: the amount of money you need to pay to buy this car
+* horsepower: unit to measure the power of the engine (1 hp = 745.7 watts)
+
+### Manufactuer
+
+Represents an automobile manufacturer
+
+Atributes:
+* id: a unique identifier for a particular manufactuer
+* num_models: number of models this manufactuer produces
+* name: name of the manufacturer
+* avg_horsepower: average horsepower of all the manufacturer's models
+* avg_price: average price of all the manufacturer's models
+
+## Relation between models
+
+There exists a one to many relationship between a manufacturer and a model, meaning that a model has only one manufacturer but a manufacturer can have one or more models. This relationship is modeled with the next figure:
+
+![](https://github.com/talamas/cs373-idb/blob/database/UML.pdf)
+
