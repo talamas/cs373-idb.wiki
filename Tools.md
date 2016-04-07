@@ -28,7 +28,7 @@ Each Car and Manufacturer has a Modal Page like the one in Figure 4 that shows t
 
 #Backend
 ##Flask
-Our Carina instance runs a Flask python application, which routes URL requests to the specified resource, and directs them to the index page if they specify an invalid address. When we have created our database Flask will use SQLAlchemy to retrieve the page specific content for each car and manufacturer page on demand, and render the webpage based on the resource template. 
+Our Carina instance runs a Flask python application, which routes URL requests to the specified resource, and directs them to the index page if they specify an invalid address. Now that we have created our database Flask uses SQLAlchemy to retrieve the page specific content for each car and manufacturer page, which is requested by the Angular controllers to render the page. Flask also services the API calls to our Cars API by querying the database through SQLAlchemy and forwarding the created json object back to the caller. 
 
 ##SQLAlchemy
 SQLAlchemy is used to manage the database on top of a MySQL server. SQLAlchemy is what lays out the resource models in models.py, and is responsible for their creation and addition into the MySQL server. SQLAlchemy also services the Cars API by handling queries and returning the resulting json objects to Flask. 
@@ -36,10 +36,14 @@ SQLAlchemy is used to manage the database on top of a MySQL server. SQLAlchemy i
 ##MySQL
 The database that we build on top of is an instance of a MySQL server hosted on our Carina server. We setup the database by adding all of the models from cars_list.json and makes_list.json. These files are created/updated by running scrape.py, which uses the [Edmunds API](http://developer.edmunds.com/) vehicles endpoint and the [Bing API](https://datamarket.azure.com/dataset/bing/search) Images endpoint. 
 
-#Embedding Media Services 
+#Data Collection
 
-##Manufacturer Logos 
+##Edmunds API
+The [Edmunds API](http://developer.edmunds.com/) vehicles endpoint is the main source of the information stored in our database. We get the list of all manufacturers and their respective models. For each model we select the newest year and basic style, as the Edmunds API subdivides models based on these attributes. 
+##Embedding Media Services 
+
+###Manufacturer Logos 
 The manufacturer logos are from [carlogos.org](http://www.carlogos.org/) and are at well formatted addresses. We can pull the image from the website for any manufactured by simply requesting it from /Car-Logos/\<Manufacturer\>-logo-1.jpg
 
-##Cars
-The car images are from the [Bing API](https://datamarket.azure.com/dataset/bing/search) Images endpoint.
+###Cars
+The car images are from the [Bing API](https://datamarket.azure.com/dataset/bing/search) Images endpoint. They are the top rated image for the bing search composed of the manufacturer name and the model name.
