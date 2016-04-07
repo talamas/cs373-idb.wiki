@@ -1,4 +1,5 @@
 ## Conceptual Model
+Every database must start with a well thought out representation of the data you are storing. We decided based on the information available from the [Edmunds API](http://developer.edmunds.com/) what information we wanted to provide, and we associate the data with either cars or car manufacturers.
 
 ### Car
 
