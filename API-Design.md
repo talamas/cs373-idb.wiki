@@ -8,29 +8,65 @@ As shown in the image above, you can specify the routing for your API. For examp
 <br>Another nice thing about Apiary is that as you go writing the blueprint, Apiary will automatically create a documentation for it. To see our documentation click [here](docs.carsapi1.apiary.io). From there anyone can make a call to the mock server which is another nice feature in Apiary. 
 
 ## Overview of our API
-We have three main API calls. The first one is a Get call that will return meta data in JSON with the URLs to the other two API calls.<br>For example, a request like <br>`Get http://sweetrides.me/api` <br>will return something this:<br>
-`        {
-            'urls': {
-                        "cars": "/cars",
-                        "manufacturers": "/manufacturers",
-                    }
-        }`
+We have two main API calls. Which will next be described.
 
-<br><br>The second API call is a Get call that will return a JSON object with a list of all the cars and the third API call is also a Get call that will return a JSON object with a list of all the manufacturers. <br>
-For example, a request like<br> `Get http://sweetrides.me/api/cars` <br>would return something like this:<br>
-`        {
-            "1":{
-                "make": "Lamborhini,
-                "model": "Centenario",
-                "year": 2015,
-                "price": 1900000,
-                "safety_rating": 3
-            },
-            "2":{
-                "make": "Lamborhini,
-                "model": "Huracan",
-                "year": 2015,
-                "price": 199000,
-                "safety_rating": 4
-            }
-        }`
+### /cars
+This call API call is is a Get call that will return a JSON object with a list of all the cars. This list of cars are going to be then handled by the AngularJS code to produce the required sorting and pagination.
+<br>
+A sample API call: 
+<br>
+`GET http://sweetrides.me/api/cars`
+<br>
+A sample response:
+<br>
+` [  `
+    `{  `
+       `"year":2016,`
+       `"id":1,`
+       `"horsepower":201,`
+       `"make":"acura",`
+       `"model":"ilx",`
+       `"price":31890.0,`
+       `"img_url":"http://ts2.mm.bing.net/th?id=OIP.M7656c6f6aaa4d51c3ddee4b1192adeeeH0&pid=15.1"`
+    `},`
+    `{  `
+       `"year":2016,`
+       `"id":2,`
+       `"horsepower":279,`
+       `"make":"acura",`
+       `"model":"rdx",`
+       `"price":40370.0,`
+       `"img_url":"http://ts4.mm.bing.net/th?id=OIP.M9e8c70aff2632ee58fc97806bf5b83ffH0&pid=15.1"`
+    `},`
+    `...`
+ `]`
+### /mans
+This API call is also a Get call that will return a JSON object with a list of all the manufacturers. As with the previous API call, all the manufacturers will be handed to the front-end and then AngularJS will take care of the sorting and pagination.<br>
+
+A sample API call: 
+<br>
+`GET http://sweetrides.me/api/mans`
+<br>
+A sample response:
+<br>
+` [  `
+    `{  `
+       `"num_models":3,`
+       `"id":1,`
+       `"max_car_id":104,`
+       `"name":"chrysler",`
+       `"avg_horsepower":291.3333333333333,`
+       `"avg_price":32971.666666666664,`
+       `"img_url":"http://www.carlogos.org/uploads/car-logos/Chrysler-logo-1.jpg"`
+    `},`
+    `{  `
+       `"num_models":8,`
+       `"id":2,`
+       `"max_car_id":152,`
+       `"name":"honda",`
+       `"avg_horsepower":190.625,`
+       `"avg_price":27965.0,`
+       `"img_url":"http://www.carlogos.org/uploads/car-logos/Honda-logo-1.jpg"`
+    `},`
+    `...`
+ `]`
