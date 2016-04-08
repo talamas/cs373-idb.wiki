@@ -3,8 +3,10 @@ The key to ensuring a quality API and web app is frequent and rigorous testing. 
 
 
 ##Unit Tests
-
-Unfortunately this does not test the front end, or the validity of the data.
+Our Unit tests are designed to ensure our database is functioning properly, and that Flask is able to use SQLAlchemy to properly add, commit, and retrieve instances of all of our models, including filtering the requests.
+At the start of every test a new session with the test database is created, and the test database calls create_all(), which drops all previous rows from every table and drops every table, then creates a new table for each model class in Models.py. This ensures that the tests are independent of each other, and failures can be properly isolated to the tests that cause them.
+Each test starts with a setup that adds in some values we grabbed from our run data. We then test that adding, filtering, and removing models work, and that the queries created return the correct row or rows.
+While the unit tests are quite thorough, they cannot test the front end, or the validity of the data.
 
 
 ##Data Correctness
