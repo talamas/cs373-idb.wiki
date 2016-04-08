@@ -15,7 +15,7 @@ This call API call is is a Get call that will return a JSON object with a list o
 <br>
 A sample API call: 
 <br>
-`GET http://sweetrides.me/api/cars`
+`GET http://sweetrides.me/api/get_cars`
 <br>
 A sample response:
 <br>
@@ -41,14 +41,60 @@ A sample response:
     `...`
  `]`
 ### /get_car/\<id\>
-This API call returns only a single Car json object or a 404 Exception if the specified ID is not in the cars database. 
+This API call returns only a single Car json object or a 404 Exception if the specified ID is not in the cars database.
+
+<br>
+A sample API call: 
+<br>
+`GET http://sweetrides.me/api/get_car/1`
+<br>
+A sample response:
+<br>
+    `{  `
+       `"year":2016,`
+       `"id":1,`
+       `"horsepower":201,`
+       `"make":"acura",`
+       `"model":"ilx",`
+       `"price":31890.0,`
+       `"img_url":"http://ts2.mm.bing.net/th?id=OIP.M7656c6f6aaa4d51c3ddee4b1192adeeeH0&pid=15.1"`
+    `}`
 
 ### /get_mans
 This API call is also a Get call that will return a JSON object with a list of all the manufacturers. As with the previous API calls, all the manufacturers will be handed to the front-end and then AngularJS will take care of the sorting and pagination.<br>
 
 A sample API call: 
 <br>
-`GET http://sweetrides.me/api/mans`
+`GET http://sweetrides.me/api/get_mans`
+<br>
+A sample response:
+<br>
+` [  `
+    `{  `
+       `"num_models":3,`
+       `"id":1,`
+       `"max_car_id":104,`
+       `"name":"chrysler",`
+       `"avg_horsepower":291.3333333333333,`
+       `"avg_price":32971.666666666664,`
+       `"img_url":"http://www.carlogos.org/uploads/car-logos/Chrysler-logo-1.jpg"`
+    `},`
+    `{  `
+       `"num_models":8,`
+       `"id":2,`
+       `"max_car_id":152,`
+       `"name":"honda",`
+       `"avg_horsepower":190.625,`
+       `"avg_price":27965.0,`
+       `"img_url":"http://www.carlogos.org/uploads/car-logos/Honda-logo-1.jpg"`
+    `},`
+    `...`
+ `]`
+### /get_man/<id>
+This API call is also a Get call that will return a single JSON object with the specified manufacturer, or a 404 Error if there is not one.<br>
+A sample API call: 
+<br>
+`GET http://sweetrides.me/api/get_mans`
 <br>
 A sample response:
 <br>
