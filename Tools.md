@@ -28,7 +28,9 @@ Each Car and Manufacturer has a Modal Page like the one in Figure 4 that shows t
 
 #Backend
 ##Flask
-Our Carina instance runs a Flask python application, which routes URL requests to the specified resource, and directs them to the index page if they specify an invalid address. Now that we have created our database Flask uses SQLAlchemy to retrieve the page specific content for each car and manufacturer page, which is requested by the Angular controllers to render the page. Flask also services the API calls to our Cars API by querying the database through SQLAlchemy and forwarding the created json object back to the caller. 
+Our Carina instance runs a Flask python application, which routes URL requests to the specified resource, and directs them to the index page if they specify an invalid address. Now that we have created our database Flask uses SQLAlchemy to retrieve the page specific content for each car and manufacturer page, which is requested by the Angular controllers to render the page. Flask also services the API calls to our Cars API by querying the MySQL database through SQLAlchemy and forwarding the created json object back to the caller.
+
+While it is possible to have Flask also render the templates and send out the html pages, this places a larger strain on the server, and causes more traffic. Instead we allow the Angular controllers to directly use the Cars API to obtain the data needed for each page. 
 
 ##SQLAlchemy
 SQLAlchemy is used to manage the database on top of a MySQL server. SQLAlchemy is what lays out the resource models in models.py, and is responsible for their creation and addition into the MySQL server. SQLAlchemy also services the Cars API by handling queries and returning the resulting json objects to Flask. 
