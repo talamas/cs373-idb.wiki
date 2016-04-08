@@ -8,7 +8,7 @@ As shown in the image above, you can specify the routing for your API. For examp
 <br>Another nice thing about Apiary is that as you go writing the blueprint, Apiary will automatically create a documentation for it. To see our documentation click [here](http://docs.carsapi1.apiary.io). From there anyone can make a call to the mock server which is another nice feature in Apiary. 
 
 ## Overview of our API
-We have two main API calls. Which will next be described.
+We have four API calls which are as follows:
 
 ### /get_cars
 This call API call is is a Get call that will return a JSON object with a list of all the cars.The list of cars is gotten from data the MySQL server, passed to SQLAlchemy to be put into a json object, then is passed through flask to the requester. This list of cars are going to be then handled by the AngularJS code to produce the required sorting and pagination.
