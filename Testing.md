@@ -1,0 +1,5 @@
+# Testing
+The key to ensuring a quality API and web app is frequent and rigorous testing. To this end we set up Travis CI, which runs the unit tests on every push, to ensure the proper functioning and cooperation of the MySQL server and the SQLAlchemy Application. Unfortunately this does not test the front end, or the validity of the data.
+<br>
+To ensure valid data we inspect the received query responses we get from the Edmund API and the URL's that we get for pictures before we add them into the models json representation, and if all the requisite fields are not present, we decided that the data was incomplete and we would omit that instance of the model from our database.
+All we can automatically check for images is that we get back a image file when we make a request to the URL, so since some images are gotten through Bing search it is possible the images are non-topical or not great images, but they are images, and they have been tagged as what we search for by Bing, so that's the best we can do short of manually checking each image.
