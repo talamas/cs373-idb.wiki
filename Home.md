@@ -8,8 +8,12 @@ Members:<br>
 * Lincoln Turner
 
 ##Introduction
+SWEg Cars is proud to presnet SweetRides.me,a modern website where anyone can find their next personal car. We offer a wide variety from the hands on Ram truck driver to the more luxurious Rolls Royce driver, anyone can find their ideal car.Buying a car is a stressful and for many of us unavoidable ordeal. Wouldn't it be better if you could just go online, look at a huge selection of cars, find out what price it goes for in the market and other information about it then just walk into a dealership and know exactly what you want. No more shady dealer trying to squeeze the extra dollar from you. 
+ 
 For many of us it has always been a dream to buy the latest sports car in the market, unfortunately for us we are college students who have to pay ever increasing tuition, but we are CS students which means we will eventually make enough money to buy what ever car we want (although we might no have time to drive it).
-Our team decided to make this project about the latest sports cars in order to learn more about them and to teach others about them, and besides who doesn't love looking at sports cars?
+Our team decided to make this project about the latest cars in order to learn more about them and to teach others about them, and besides who doesn't love looking at new cars?
 
 ##Problems & Purpose
-There are many things about cars that most of us don't know when buying a car, even less when comparing one sports car to another since they include more specification that are not available to the typical consumer. We have found some Restful APIs that include information about these type of cars and we will use it to display what we consider to be the most important information about the cars, and the companies that manufacture them.
+There are many things about cars that most of us don't know when buying a car, even less when comparing one car to another since they include more specification that are not available to the typical consumer. We have found some Restful APIs that include information about these type of cars and we will use it to display what we consider to be the most important information about the cars, and the companies that manufacture them.
+
+One of the main problem that we will face (apart from it being the first time we use many of these services) is too understand what are the most important attributes of a car. While many of us feel strongly towards a certain color or wheel size, there are many more important features like horsepower and model that we ignore. We hope that who ever uses this application will know more about cars than before.
