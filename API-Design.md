@@ -10,8 +10,8 @@ As shown in the image above, you can specify the routing for your API. For examp
 ## Overview of our API
 We have two main API calls. Which will next be described.
 
-### /cars
-This call API call is is a Get call that will return a JSON object with a list of all the cars. This list of cars are going to be then handled by the AngularJS code to produce the required sorting and pagination.
+### /get_cars
+This call API call is is a Get call that will return a JSON object with a list of all the cars.The list of cars is gotten from data the MySQL server, passed to SQLAlchemy to be put into a json object, then is passed through flask to the requester. This list of cars are going to be then handled by the AngularJS code to produce the required sorting and pagination.
 <br>
 A sample API call: 
 <br>
@@ -40,8 +40,11 @@ A sample response:
     `},`
     `...`
  `]`
-### /mans
-This API call is also a Get call that will return a JSON object with a list of all the manufacturers. As with the previous API call, all the manufacturers will be handed to the front-end and then AngularJS will take care of the sorting and pagination.<br>
+### /get_car/\<id\>
+This API call returns only a single Car json object or a 404 Exception if the specified ID is not in the cars database. 
+
+### /get_mans
+This API call is also a Get call that will return a JSON object with a list of all the manufacturers. As with the previous API calls, all the manufacturers will be handed to the front-end and then AngularJS will take care of the sorting and pagination.<br>
 
 A sample API call: 
 <br>
