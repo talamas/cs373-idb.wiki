@@ -5,7 +5,7 @@ We made the design of our API using Apiary. Apiary is a tool that lets you creat
 ![](https://github.com/talamas/cs373-idb/blob/master/app/static/img/blueprint.png)
 
 As shown in the image above, you can specify the routing for your API. For example, when someone does a Get request to the root of our API he will get a JSON response specifying the urls for the different requests he can make using our API. 
-<br>Another nice thing about Apiary is that as you go writing the blueprint, Apiary will automatically create a documentation for it. To see our documentation click [here](www.docs.carsapi1.apiary.io). From there anyone can make a call to the mock server which is another nice feature in Apiary. 
+<br>Another nice thing about Apiary is that as you go writing the blueprint, Apiary will automatically create a documentation for it. To see our documentation click [here](http://docs.carsapi1.apiary.io). From there anyone can make a call to the mock server which is another nice feature in Apiary. 
 
 ## Overview of our API
 We have two main API calls. Which will next be described.
