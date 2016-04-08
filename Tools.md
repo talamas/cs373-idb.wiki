@@ -15,15 +15,15 @@ Bootstrap is a sleek, intuitive, and powerful mobile first front-end framework f
 
 We used several Bootstrap frameworks in our Navigation Bar. We made several changes in our css files such as making the border transparent, using several colors and several fonts. Some of the fonts like Roboto Slab and Monserrat were obtained from Google Api https://fonts.googleapis.com/css?family=Roboto+Slab:400,100,300,700, https://fonts.googleapis.com/css?family=Kaushan+Script, https://fonts.googleapis.com/css?family=Droid+Serif:400,700,400italic,700italic
 
-![Figure 1. Navigation Bar](https://github.com/talamas/cs373-idb/blob/dev/app/static/img/wiki/Screen%20Shot%202016-03-24%20at%204.49.39%20PM.png)
+![Figure 1. Navigation Bar] (https://github.com/talamas/cs373-idb/blob/dev/app/static/img/wiki/Screen%20Shot%202016-03-24%20at%204.49.39%20PM.png)
 
 We also made the words "Manufacturers", "Cars" and "About" clickable so that the page takes you to the part of the website related with that keyword. 
 
-![Figure 2. Cars](https://github.com/talamas/cs373-idb/blob/dev/app/static/img/wiki/Screen%20Shot%202016-03-24%20at%204.49.09%20PM.png)
+![Figure 2. Cars] (https://github.com/talamas/cs373-idb/blob/dev/app/static/img/wiki/Screen%20Shot%202016-03-24%20at%204.49.09%20PM.png)
 ![Figure 3. Manufacturers](https://github.com/talamas/cs373-idb/blob/dev/app/static/img/wiki/Screen%20Shot%202016-03-24%20at%204.49.01%20PM.png)
 For our tables we used user defined fonts, and we limited the size of the picture in the table. For the pictures we used responsive layouts. The Tables are centered and we set a max height for each row which shrank the pictures. 
 
-![Figure 4. Modal page](https://github.com/talamas/cs373-idb/blob/dev/app/static/img/wiki/Screen%20Shot%202016-03-24%20at%205.12.00%20PM.png)
+![Figure 4. Modal page] (https://github.com/talamas/cs373-idb/blob/dev/app/static/img/wiki/Screen%20Shot%202016-03-24%20at%205.12.00%20PM.png)
 Each Car and Manufacturer has a Modal Page like the one in Figure 4 that shows the main image of the car or the manufacturer, a description about the car or manufacturer, clickable images of related manufacturers (if the image is a car) or related cars (if the image was a manufacturer), and a button to close the modal page.
 
 #Backend
@@ -34,20 +34,21 @@ Our Carina instance runs a Flask python application, which routes URL requests t
 SQLAlchemy is used to manage the database on top of a MySQL server. SQLAlchemy is what lays out the resource models in models.py, and is responsible for their creation and addition into the MySQL server. SQLAlchemy also services the Cars API by handling queries and returning the resulting json objects to Flask. 
 
 ##MySQL
-The database that we build on top of is an instance of a MySQL server hosted on our Carina server. We setup the database by adding all of the models from cars_list.json and makes_list.json. These files are created/updated by running scrape.py, which uses the [Edmunds API](http://developer.edmunds.com/) vehicles endpoint and the [Bing API](https://datamarket.azure.com/dataset/bing/search) Images endpoint. 
+The database that we build on top of is an instance of a MySQL server hosted on our Carina server. We setup the database by adding all of the models from cars_list.json and makes_list.json. These files are created/updated by running scrape.py, which uses the [Edmunds API] (http://developer.edmunds.com/) vehicles endpoint and the [Bing API] (https://datamarket.azure.com/dataset/bing/search) Images endpoint. 
 
 #Data Collection
 
 ##Edmunds API
-The [Edmunds API](http://developer.edmunds.com/) vehicles endpoint is the main source of the information stored in our database. We get the list of all manufacturers and their respective models. For each model we select the newest year and basic style, as the Edmunds API subdivides models based on these attributes. In the future we might get all of the years and/or styles from the database. 
+The [Edmunds API](http://developer.edmunds.com/) vehicles endpoint is the main source of the information stored in our database. We get the list of all manufacturers and their respective models. For each model we select the newest year and basic style, as the Edmunds API subdivides models based on these attributes. In the future we might get all of the years and/or styles from the database.
+The free Edmunds API key allows for 2 queries per second, so scraping the database for all of the required information for all cars takes a while. We cached the responses while developing, and only directly call the API when updating the scraped information.
 
 ##Bing API
-The 
+The [Bing API] (https://datamarket.azure.com/dataset/bing/search) has many endpoints for all of the types of search queries. We only use the Images endpoint currently, though we are looking into adding videos for cars as well. We also use a modified version of the wrapper [Py-Bing-Search](https://github.com/tristantao/py-bing-search) to make querying and error handling easier.
 
 ##Embedding Media Services 
 
 ###Manufacturer Logos 
-The manufacturer logos are from [carlogos.org](http://www.carlogos.org/) and are at well formatted addresses. We can pull the image from the website for any manufactured by simply requesting it from /Car-Logos/\<Manufacturer\>-logo-1.jpg . We found that some of the manufacturers logos were not present, so if they are not found then we fall back on using the [Bing API] (https://datamarket.azure.com/dataset/bing/search).
+The manufacturer logos are from [carlogos.org] (http://www.carlogos.org/) and are at well formatted addresses. We can pull the image from the website for any manufactured by simply requesting it from /Car-Logos/\<Manufacturer\>-logo-1.jpg . We found that some of the manufacturers logos were not present, so if they are not found then we fall back on using the [Bing API] (https://datamarket.azure.com/dataset/bing/search).
 
 ###Cars
 The car images are from the [Bing API] (https://datamarket.azure.com/dataset/bing/search) Images endpoint. They are the top rated image for the bing search composed of the manufacturer name and the model name.
