@@ -34,7 +34,7 @@ Our Carina instance runs a Flask python application, which routes URL requests t
 SQLAlchemy is used to manage the database on top of a MySQL server. SQLAlchemy is what lays out the resource models in models.py, and is responsible for their creation and addition into the MySQL server. SQLAlchemy also services the Cars API by handling queries and returning the resulting json objects to Flask. 
 
 ##MySQL
-The database that we build on top of is an instance of a MySQL server hosted on our Carina server. We setup the database by adding all of the models from cars_list.json and makes_list.json. These files are created/updated by running scrape.py, which uses the [Edmunds API] (http://developer.edmunds.com/) vehicles endpoint and the [Bing API] (https://datamarket.azure.com/dataset/bing/search) Images endpoint. 
+The database that we build on top of is an instance of a MySQL server hosted on our Carina server. We setup the database by adding all of the models from cars_list.json and makes_list.json. These files are created/updated by running scrape.py, which uses the [Edmunds API] (http://developer.edmunds.com/) vehicles endpoint and the [Bing API] (https://datamarket.azure.com/dataset/bing/search) Images endpoint. We set up the MySQL server using the default parameters and InnoDB as the storage engine. The MySQL database is persistent between sessions of the app, and in only changed when we run db create from Carina, which proceeds to drop all of the tables and procedures, and recreate them from the stored json files. This means that while the database will be clean, it might not have fresh data if the json files (cars_list.json and makes_list.json) are not up to date. 
 
 #Data Collection
 
