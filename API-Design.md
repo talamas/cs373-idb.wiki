@@ -90,7 +90,7 @@ A sample response:
     `},`
     `...`
  `]`
-### /get_man/<id>
+### /get_man/\<id\>
 This API call is also a Get call that will return a single JSON object with the specified manufacturer, or a 404 Error if there is not one.<br>
 A sample API call: 
 <br>
