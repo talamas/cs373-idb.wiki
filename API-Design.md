@@ -94,11 +94,10 @@ A sample response:
 This API call is also a Get call that will return a single JSON object with the specified manufacturer, or a 404 Error if there is not one.<br>
 A sample API call: 
 <br>
-`GET http://sweetrides.me/api/get_mans`
+`GET http://sweetrides.me/api/get_man/1`
 <br>
 A sample response:
 <br>
-` [  `
     `{  `
        `"num_models":3,`
        `"id":1,`
@@ -107,15 +106,4 @@ A sample response:
        `"avg_horsepower":291.3333333333333,`
        `"avg_price":32971.666666666664,`
        `"img_url":"http://www.carlogos.org/uploads/car-logos/Chrysler-logo-1.jpg"`
-    `},`
-    `{  `
-       `"num_models":8,`
-       `"id":2,`
-       `"max_car_id":152,`
-       `"name":"honda",`
-       `"avg_horsepower":190.625,`
-       `"avg_price":27965.0,`
-       `"img_url":"http://www.carlogos.org/uploads/car-logos/Honda-logo-1.jpg"`
-    `},`
-    `...`
- `]`
+    `}`
