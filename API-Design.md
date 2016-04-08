@@ -60,12 +60,12 @@ A sample response:
        `"img_url":"http://ts2.mm.bing.net/th?id=OIP.M7656c6f6aaa4d51c3ddee4b1192adeeeH0&pid=15.1"`
     `}`
 
-### /get_mans
+### /get_manufacturers
 This API call is also a Get call that will return a JSON object with a list of all the manufacturers. As with the previous API calls, all the manufacturers will be handed to the front-end and then AngularJS will take care of the sorting and pagination.<br>
 
 A sample API call: 
 <br>
-`GET http://sweetrides.me/api/get_mans`
+`GET http://sweetrides.me/api/get_manufacturers`
 <br>
 A sample response:
 <br>
@@ -90,11 +90,11 @@ A sample response:
     `},`
     `...`
  `]`
-### /get_man/\<id\>
+### /get_manufacturer/\<id\>
 This API call is also a Get call that will return a single JSON object with the specified manufacturer, or a 404 Error if there is not one.<br>
 A sample API call: 
 <br>
-`GET http://sweetrides.me/api/get_man/1`
+`GET http://sweetrides.me/api/get_manufacturer/1`
 <br>
 A sample response:
 <br>
@@ -107,3 +107,4 @@ A sample response:
        `"avg_price":32971.666666666664,`
        `"img_url":"http://www.carlogos.org/uploads/car-logos/Chrysler-logo-1.jpg"`
     `}`
+
