@@ -55,3 +55,8 @@ The manufacturer logos are from [carlogos.org] (http://www.carlogos.org/) and ar
 
 ###Cars
 The car images are from the [Bing API] (https://datamarket.azure.com/dataset/bing/search) Images endpoint. They are the top rated image for the bing search composed of the manufacturer name and the model name.
+
+#Others
+
+##GitHub
+We used GitHub to host our code. When working in pairs is really easy to do pair programming and that way you never ran into problems when merging the code. But when you are working in teams of 4 or more, like in this problem, this is no longer an option. When working on teams it is always challenging to come up with a way to merge all of the code. Here is where GitHub comes to play. By allowing branching it makes it easy to merge the code that each one wrote. Collaborations has not been that easy. Specially because when someone pushes some code, another person can see the changes that person did line by line. 
