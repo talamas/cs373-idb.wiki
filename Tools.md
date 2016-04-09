@@ -28,7 +28,7 @@ For our tables we used user defined fonts, and we limited the size of the pictur
 Each Car and Manufacturer has a Modal Page like the one in Figure 4 that shows the main image of the car or the manufacturer, a description about the car or manufacturer, clickable images of related manufacturers (if the image is a car) or related cars (if the image was a manufacturer), and a button to close the modal page.
 
 #Backend
-The Backend of our Flask web application is a MySQL server that is managed by SQLAlchemy, which takes care of data entry and retrieval. The MySQL server is hosted on a separate docker container on Rackspace, and is persistent across sessions of the app.
+The database at the backend of our Flask web application is a MySQL server that is managed by SQLAlchemy, which takes care of data entry and retrieval. The MySQL server is hosted on a separate docker container on Rackspace, and is persistent across sessions of the app.
 
 ##Flask
 Our Carina instance runs a Flask python application, which routes URL requests to the specified resource, and directs them to the index page if they specify an invalid address. Now that we have created our database Flask uses SQLAlchemy to retrieve the page specific content for each car and manufacturer page, which is requested by the Angular controllers to render the page. Flask also services the API calls to our Cars API by querying the MySQL database through SQLAlchemy and forwarding the created json object back to the caller.
