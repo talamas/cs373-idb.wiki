@@ -10,8 +10,19 @@ Atributes:
 * make: manufacturer who produces and sells this particular model
 * model: a brand of vehicle produced and sold by a manufacturer
 * price: the amount of money you need to pay to buy this car
-* horsepower: unit to measure the power of the engine (1 hp = 745.7 watts)
 * img_url: Url of the top bing image search of the car
+
+### Engine
+
+Represents an automobile engine. 
+
+Atributes:
+* id: a unique identifier for a particular engine
+* name: a string that describes the engine. Varies in length and content for different engines.
+* torque: The torque, in foot-pounds, of the given engine
+* horsepower: unit to measure the power of the engine (1 hp = 745.7 watts)
+* fuelType: a description of the fuel that is recommended for the engine
+* cylinder: the number of gas chamber cylinders that the engine has
 
 ### Manufactuer
 
@@ -27,9 +38,13 @@ Atributes:
 
 ## Relation between models
 
-There exists a one to many relationship between a manufacturer and a model, meaning that a model has only one manufacturer but a manufacturer can have one or more models. This relationship is modeled with the next figure:
+There exists a one to many relationship between a manufacturer and a model, meaning that a model has only one manufacturer but a manufacturer can have one or more models.
 
-![](https://github.com/talamas/cs373-idb/blob/database/UML.png)
+There is also a many to one relationship between a model and an engine. This is because many cars can have the same engine, but each car has only one engine (ignoring special modifications or custom models, as such information is not contained in the database).
+ 
+These two relationships are modeled with the next figure:
+
+![](http://yuml.me/diagram/scruffy/class/[Model]1..* -1[Manufacturer], [Engine]1 - 0..*[Model])
 
 ## Physical Model
 
@@ -43,11 +58,22 @@ This details the specific data types and properties of the models.
 | Attribute name | Type       |
 | ------------- |-------------| 
 | id* | Integer |
-| make_id** | Integer   | 
+| make_id** | Integer   |
+| engine_id** | Integer  | 
 | model | Unique String(80) |
 |year| Integer |
 |price| Integer|
-|horsepower| Integer |
+
+
+###Engines
+| Attribute name | Type       |
+| ------------- |-------------| 
+| id*  | Integer  |
+| name | String(80) |
+| fuel_type | String(80)|
+| torque | Integer |
+|  horsepower  | Integer |
+|cylinder | Integer|
 
 ###Manufacturers
 | Attribute name | Type       |
