@@ -1,6 +1,8 @@
 ## Planitpoker
 For Phase3 of the project, the team was asked to create user stories, or time estimations for specific tasks that still needed to be completed as a method of prioritization. We used [planitpoker](www.planitpoker.com), a site which allows teams developers to independently create time estimations for numerous tasks which are then merged for a single team estimation. The time estimations we used are equivalent to an hour, with "0" being less than an hour.
 
+We each voted on a time estimate, and then spent time discussing our reasoning for the estimate, and then coming to an agreement as a group of the best estimate. We were rather accurate with our estimates after discussion, because we mostly defaulted to the votes of the people who would be completing the story. 
+
 ## Tasks
 **Story 1:** Update Apiary API. We need to include calls so that our data can be accessed for our third module named "engines".   
 
@@ -12,7 +14,7 @@ For Phase3 of the project, the team was asked to create user stories, or time es
 
 **Estimated time:** 3(3 - 4 hours)
 
-**Actual:** 3 hours
+**Actual:** 4 hours
 
 **Story 3:** Create a webpage for 3rd model. We need to make a third partial template for the engines page. This page will use the newly create Engines Json to fill it's data table.
 
