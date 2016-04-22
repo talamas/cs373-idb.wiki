@@ -8,7 +8,7 @@ As shown in the image above, you can specify the routing for your API. For examp
 <br>Another nice thing about Apiary is that as you go writing the blueprint, Apiary will automatically create a documentation for it. To see our documentation click [here](http://docs.carsapi1.apiary.io). From there anyone can make a call to the mock server which is another nice feature in Apiary. 
 
 ## Overview of our API
-We have four API calls which are as follows:
+We have six API calls which are as follows:
 
 ### /get_cars
 This call API call is is a Get call that will return a JSON object with a list of all the cars.The list of cars is gotten from data the MySQL server, passed to SQLAlchemy to be put into a json object, then is passed through flask to the requester. This list of cars are going to be then handled by the AngularJS code to produce the required sorting and pagination.
@@ -107,4 +107,51 @@ A sample response:
        `"avg_price":32971.666666666664,`
        `"img_url":"http://www.carlogos.org/uploads/car-logos/Chrysler-logo-1.jpg"`
     `}`
+
+------------------------
+
+### /get_engines
+This API call is also a Get call that will return a JSON object with a list of all the engines. As with the previous API calls, all the engines will be handed to the front-end and then AngularJS will take care of the sorting and pagination.<br>
+
+A sample API call: 
+<br>
+`GET http://sweetrides.me/api/get_engines`
+<br>
+A sample response:
+<br>
+'['
+  '{'
+    '"id": 0,'
+    '"name": "3.0L V6 24 Valve Supercharger Gas Premium Unleaded (required)",'
+    '"cylinder": 6,'
+    '"horsepower": 333,'
+    '"torque": 325,'
+    '"fuelType": "premium unleaded (required)"'
+  '},'
+  '{'
+    '"id": 1,'
+    '"name": "Erb",'
+    '"cylinder": 6,'
+    '"horsepower": 295,'
+    '"torque": 262,'
+    '"fuelType": "flex-fuel (unleaded/E85)"'
+  '}'
+  '...'
+']'
+### /get_engine/\<id\>
+This API call is also a Get call that will return a single JSON object with the specified engine, or a 404 Error if there is not one.<br>
+A sample API call: 
+<br>
+`GET http://sweetrides.me/api/get_engine/1`
+<br>
+A sample response:
+<br>
+    '{'
+  '"id": 1,'
+  '"name": "Erb",'
+  '"cylinder": 6,'
+  '"horsepower": 295,'
+  '"torque": 262,'
+  '"fuelType": "flex-fuel (unleaded/E85)"'
+'}'
 
